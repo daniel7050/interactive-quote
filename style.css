@@ -1,0 +1,73 @@
+/* Import Google Font */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  background: #f5f5f5;
+  min-height: 100vh;
+  transition: background-color 0.5s, color 0.5s;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.quote-box {
+  background: #fff;
+  padding: 2rem 2.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+blockquote {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin: 0 0 1rem 0;
+  color: #333;
+}
+
+cite {
+  display: block;
+  font-size: 1rem;
+  font-style: italic;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+button#new-quote {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button#new-quote:hover {
+  background: #0056b3;
+}
+
+@media (max-width: 600px) {
+  .quote-box {
+    padding: 1rem 1.2rem;
+  }
+  blockquote {
+    font-size: 1.1rem;
+  }
+  cite {
+    font-size: 0.9rem;
+  }
+  button#new-quote {
+    font-size: 0.95rem;
+    padding: 0.6rem 1.2rem;
+  }
+}
